@@ -8,7 +8,7 @@ From front-end to back-end, I've got you covered from start to finish, with a sp
 - 🔭 I’m currently working on cool stuff for Scandlines 🛳️
 - 📫 How to reach me: [My Website](https://clausreinhold.com/)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=clausr1990)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=ClausR1990&langs_count=6&theme=shadow_blue)](https://github-stats-extended.vercel.app/api/top-langs?username=ClausR1990&langs_count=6&theme=shadow_blue)
 
 <!--
 **ClausR1990/ClausR1990** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
